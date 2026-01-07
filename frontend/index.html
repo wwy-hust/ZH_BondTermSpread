@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>国债期限利差可视化</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>中国国债期限利差变动情况</h1>
+            <p class="subtitle">十年期国债收益率 - 一年期国债收益率</p>
+        </header>
+        
+        <div class="control-panel">
+            <div class="controls">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="toggle-bond1y" checked>
+                    <span>一年期国债收益率</span>
+                </label>
+                <label class="checkbox-label">
+                    <input type="checkbox" id="toggle-bond10y" checked>
+                    <span>十年期国债收益率</span>
+                </label>
+                <label class="checkbox-label">
+                    <input type="checkbox" id="toggle-spread" checked>
+                    <span>利差（十年期-一年期）</span>
+                </label>
+            </div>
+            <button id="update-btn" class="update-btn">更新数据</button>
+        </div>
+        
+        <div id="chart-container" class="chart-container"></div>
+        
+        <div id="status" class="status"></div>
+    </div>
+    
+    <script src="/static/app.js"></script>
+</body>
+</html>
+
